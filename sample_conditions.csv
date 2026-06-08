@@ -1,0 +1,4 @@
+condition
+T_coolant > T_target
+flow_rate >= 2
+pressure_drop < 45

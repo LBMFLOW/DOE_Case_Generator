@@ -1,0 +1,5 @@
+name,unit,range
+T_coolant,C,20:80
+T_target,C,30:70
+flow_rate,L_min,1:10
+pressure_drop,kPa,5:50
